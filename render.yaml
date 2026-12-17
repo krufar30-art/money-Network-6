@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: eqd6-ledger
+    runtime: static
+    buildCommand: echo "static site"
+    staticPublishPath: .
